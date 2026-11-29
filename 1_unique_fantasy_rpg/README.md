@@ -75,7 +75,7 @@ Each round, a combatant can use a consumable or attack. If they use a consumable
 
 If they attack, they roll a d20 and add the attack bonus of the weapon. If it is greater than or equal to (10 + Target Dexterity) then they hit. A hit does (damage of the weapon + Strength) to the target's HP. If either combatant's HP falls to 0 or below, they lose. (See `Adventuring` for player death.)
 
-Enemies always attack.
+Enemies always act. Most enemies can only attack. Some enemies have a special action, which they have a chance of using.
 
 An attack always deals at least 1 damage if it hits.
 
