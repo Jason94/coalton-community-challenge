@@ -4,6 +4,22 @@ The challenge is to create Unique Fantasy RPG, a text-based RPG game.
 
 This file lays out the basic requirements for the game. It does not describe exactly how the text menus, descriptions, etc. should be presented to the player.
 
+## Using the Project Template
+
+This directory contains a small project template to get you started. To start, clone this repository into a Common Lisp workspace folder. By default, that's `~/quicklisp/local-projects` or `~/.roswell/local-projects` if using Roswell.
+
+Then, you can load the project by opening a REPL and running:
+
+```lisp
+(asdf:load-system "Unique Fantasy RPG")
+```
+
+and run the main function with:
+
+```lisp
+(unique-fantasy-rpg:main)
+```
+
 ## Character Creation
 
 When the game starts, the user is prompted to create a character with the following information:

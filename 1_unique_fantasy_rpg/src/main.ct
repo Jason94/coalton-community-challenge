@@ -1,0 +1,12 @@
+(cl:defpackage #:unique-fantasy-rpg
+  (:use #:coalton #:coalton-prelude)
+  (:export
+   #:main))
+
+(cl:in-package #:unique-fantasy-rpg)
+
+(coalton-toplevel
+
+  (declare main (Void -> Void))
+  (define (main)
+    (print "Hello!")))
