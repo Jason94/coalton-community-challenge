@@ -1,0 +1,77 @@
+Item name: Potion of Minor Cure
+Type: Consumable
+Price: 3gp
+Effect: Heal(Target:Self, Amount:1d4+2)
+
+Item name: Potion of Major Cure
+Type: Consumable
+Price: 6gp
+Effect: Heal(Target:Self, Amount:2d4+3)
+
+Item name: Potion of Minor Enhancement
+Type: Consumable
+Price: 3gp
+Effect: Enhanced(Target:Self, Duration:3)
+
+Item name: Potion of Major Enhancement
+Type: Consumable
+Price: 6gp
+Effect: Enhanced(Target:Self, Duration:Fight)
+
+Item name: Vial of Corrosive Acid
+Type: Consumable
+Price: 4gp
+Effect: Bleed(Target:Opponent)
+
+Item name: Slowing Powder
+Type: Consumable
+Price: 3gp
+Effect: Sluggish(Target:Opponent)
+
+Item name: Sword
+Type: Weapon
+Price: 6gp
+Attack Bonus: 1
+Damage: 1d6
+
+Item name: Dagger
+Type: Weapon
+Price: 3gp
+Attack Bonus: 0
+Damage: 1d4-1
+On Hit: Bleed(Target:Opponent)
+On Hit Chance: 0.25
+
+Item name: Mace
+Type: Weapon
+Price: 5gp
+Attack Bonus: 0
+Damage: 1d6
+
+Item name: Battleaxe
+Type: Weapon
+Price: 8gp
+Attack Bonus: 0
+Damage: 1d8
+
+Item name: Spear
+Type: Weapon
+Price: 8gp
+Attack Bonus: 3
+Damage: 1d4
+
+Item name: Bloodfang
+Type: Weapon
+Price: 15gp
+Attack Bonus: 2
+Damage: 1d6
+On Hit: Bleed(Target:Opponent)
+On Hit Chance: 0.3
+
+Item name: Gravebreaker
+Type: Weapon
+Price: 18gp
+Attack Bonus: 1
+Damage: 1d8
+On Hit: Sluggish(Target:Opponent)
+On Hit Chance: 0.4

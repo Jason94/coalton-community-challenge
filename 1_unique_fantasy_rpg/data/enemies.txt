@@ -1,0 +1,46 @@
+Enemy name: Goblin
+Strength: 2
+Dexterity: 3
+Constitution: 2
+Attack Bonus: 1
+Damage: 1d6
+HP: 2d3-1
+Loot: 1gp, Sword (0.1 chance)
+XP Award: 2
+# Note: Goblins are stupid, and will still enhance themselves if they're already enhanced
+Special Action: Enhanced(Target:Self, Duration:Fight)
+Special Action Chance: 0.2
+
+Enemy name: Slime
+Strength: 1
+Dexterity: 1
+Constitution: 3
+Attack Bonus: 0
+Damage: 1d3
+HP: 1d6+2
+Loot: 1gp
+XP Award: 1
+
+Enemy name: Zombie
+Strength: 3
+Dexterity: 1
+Constitution: 4
+Attack Bonus: 0
+Damage: 1d4
+HP: 2d4+2
+Loot: 1d3gp
+XP Award: 3
+On Hit: Sluggish(Target:Opponent)
+On Hit Chance: 0.25
+
+Enemy name: Rat
+Strength: 1
+Dexterity: 4
+Constitution: 1
+Attack Bonus: 0
+Damage: 1d2
+HP: 1d3+1
+Loot: 1gp
+XP Award: 1
+On Hit: Bleed(Target:Opponent)
+On Hit Chance: 0.2
