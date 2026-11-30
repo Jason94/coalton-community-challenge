@@ -11,7 +11,7 @@ This directory contains a small project template to get you started. To start, c
 Then, you can load the project by opening a REPL and running:
 
 ```lisp
-(asdf:load-system "Unique Fantasy RPG")
+(ql:quickload :unique-fantasy-rpg)
 ```
 
 and run the main function with:

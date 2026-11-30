@@ -1,4 +1,4 @@
-(asdf:defsystem "Unique Fantasy RPG"
+(asdf:defsystem "unique-fantasy-rpg"
   :defsystem-depends-on ("coalton-asdf")
   :depends-on ("coalton")
   :pathname "src/"
