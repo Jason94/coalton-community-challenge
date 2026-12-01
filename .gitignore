@@ -4,3 +4,4 @@
 tmp/
 
 *.fasl
+.pre-commit-config.yaml
