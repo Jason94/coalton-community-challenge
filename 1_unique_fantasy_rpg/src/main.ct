@@ -6,7 +6,26 @@
 (cl:in-package #:unique-fantasy-rpg)
 
 (coalton-toplevel
-
   (declare main (Void -> Void))
   (define (main)
-    (print "Hello!")))
+    (print "Hello!"))
+
+  (declare random ( Integer -> Integer ))
+  (define (random n)
+    (let ((m (abs n)))
+      (* (if (positive? n) 1 -1)
+         (lisp (-> Integer) (m)
+           (cl:random m)))))
+
+  (define-type Dice
+    "Dice class representing a die or combination of dice with a positive or negative modifier.
+(Dice <number of dice> <sides> <modifier>)."
+    (Dice UFix U32 Integer))
+  (declare roll (Dice -> Integer))
+  (define (roll (Dice number sides modifier))
+    "Roll D, applying any special effects."
+    (+ 1 (+ modifier (for ((sum 0 (+ sum (random (into sides)))))
+                          :returns sum
+                          :repeat number)))))
+
+
